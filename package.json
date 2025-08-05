@@ -2,7 +2,11 @@
   "name": "vscode-open-in-github",
   "displayName": "Open in GitHub",
   "description": "Open the current line in GitHub",
-  "version": "0.0.1",
+  "version": "0.1.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matthiasgeihs/vscode-open-in-github.git"
+  },
   "engines": {
     "vscode": "^1.74.0"
   },
